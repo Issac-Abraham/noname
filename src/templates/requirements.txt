@@ -1,0 +1,12 @@
+# Python Dependencies
+# 
+# Install with: pip install -r requirements.txt
+# 
+# For development: pip install -r requirements.txt -r requirements-dev.txt
+
+# Core dependencies (add your dependencies here)
+
+# Example dependencies:
+# requests>=2.31.0
+# numpy>=1.24.0
+# pandas>=2.0.0

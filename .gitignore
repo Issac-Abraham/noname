@@ -1,0 +1,148 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Dependency Directories
+node_modules/
+jspm_packages/
+bower_components/
+vendor/
+venv/
+env/
+ENV/
+.venv/
+.Python
+
+# Build Output
+dist/
+build/
+out/
+target/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+*.dll
+*.exe
+*.o
+*.a
+.lib
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Coverage and Testing
+coverage/
+.nyc_output/
+*.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.hypothesis/
+junit.xml
+test-results/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Compiled Source
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Cache
+.cache/
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.next/
+.nuxt/
+.docusaurus/
+
+# Lock Files (uncomment if you want to ignore them)
+# package-lock.json
+# yarn.lock
+# Gemfile.lock
+# Pipfile.lock
+
+# Documentation Build
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Serverless
+.serverless/
+.fusebox/
+.dynamodb/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Docker
+docker-compose.override.yml
+
+# Security
+*.pem
+*.key
+*.cert
+*.crt
+credentials.json
+secrets.yaml

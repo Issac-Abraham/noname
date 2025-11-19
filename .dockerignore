@@ -1,0 +1,80 @@
+# Git files
+.git
+.gitignore
+.gitattributes
+
+# CI/CD
+.github
+
+# Documentation
+*.md
+docs/
+examples/
+
+# IDE and Editor Files
+.vscode
+.idea
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# Dependencies
+node_modules
+bower_components
+vendor
+venv
+env
+.venv
+
+# Build and Test
+dist
+build
+target
+coverage
+.nyc_output
+*.test
+*.spec.js
+tests/
+__tests__/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Cache
+.cache
+.parcel-cache
+.next
+.nuxt
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Development tools
+Makefile
+*.sh
+.editorconfig
+
+# Other
+LICENSE
+CHANGELOG.md
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+SECURITY.md

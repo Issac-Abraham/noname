@@ -1,0 +1,82 @@
+version: '3.8'
+
+services:
+  # Main application service
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - NODE_ENV=production
+      # Add your environment variables here
+    volumes:
+      - ./src:/app/src
+      # Add volumes for development
+    depends_on:
+      - db
+      - cache
+    restart: unless-stopped
+    networks:
+      - app-network
+
+  # Database service (PostgreSQL example)
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: ${DB_NAME:-noname}
+    ports:
+      - "5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    restart: unless-stopped
+    networks:
+      - app-network
+
+  # Cache service (Redis example)
+  cache:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - cache-data:/data
+    restart: unless-stopped
+    networks:
+      - app-network
+
+  # Optional: Database admin interface
+  # adminer:
+  #   image: adminer:latest
+  #   ports:
+  #     - "8081:8080"
+  #   depends_on:
+  #     - db
+  #   restart: unless-stopped
+  #   networks:
+  #     - app-network
+
+  # Optional: Cache admin interface
+  # redis-commander:
+  #   image: rediscommander/redis-commander:latest
+  #   environment:
+  #     - REDIS_HOSTS=local:cache:6379
+  #   ports:
+  #     - "8082:8081"
+  #   depends_on:
+  #     - cache
+  #   restart: unless-stopped
+  #   networks:
+  #     - app-network
+
+volumes:
+  db-data:
+    driver: local
+  cache-data:
+    driver: local
+
+networks:
+  app-network:
+    driver: bridge
