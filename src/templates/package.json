@@ -1,0 +1,33 @@
+{
+  "name": "noname",
+  "version": "0.1.0",
+  "description": "Add your project description here",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Issac-Abraham",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Issac-Abraham/noname.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Issac-Abraham/noname/issues"
+  },
+  "homepage": "https://github.com/Issac-Abraham/noname#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
